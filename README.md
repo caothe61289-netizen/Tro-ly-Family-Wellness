@@ -7,3 +7,4 @@ Tủ hồ sơ trợ lý Family Wellness (lớp Học chắc).
 - `docs/HUONG-DAN-CAI.md`: hướng dẫn cài skill.
 
 Nguồn: tệp hoc-chac-family-wellness.zip trong thư mục Google Drive "tro-ly-family-wellness".
+- `second-brain/`: quy tắc, công thức, quy trình đã duyệt, dùng chung mọi máy (không chứa số liệu thật).
